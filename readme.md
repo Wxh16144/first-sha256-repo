@@ -23,7 +23,7 @@ git rev-parse --show-object-format
 # Should output: sha256
 ```
 
-> ⚠️ Notes
+> [!NOTE]
 > - SHA-1 and SHA-256 repos are **not directly interoperable**. Cannot push/fetch between them directly.
 > - Repository hash format is fixed on creation; cannot convert an existing sha1 repo to sha256 in-place.
 > - Requires Git >= 2.30 for sha256 object format support.
